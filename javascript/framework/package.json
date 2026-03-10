@@ -1,0 +1,1 @@
+{"name":"js-fw","private":true,"scripts":{"start":"node app.js"},"dependencies":{"express":"^4.19.2"}}
